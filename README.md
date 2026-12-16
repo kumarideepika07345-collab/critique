@@ -10,7 +10,7 @@
 
 <p align="center">
   Critique is an open-source platform for focused human feedback. Share a
-  project, ask one specific question, and see what real people think.
+  project, ask one specific question, and see what real people honestly think.
 </p>
 
 <p align="center">
